@@ -1,5 +1,3 @@
-
-### 4. **CI/CD Page**
 **Goal:** Explain how to set up continuous integration and deployment with GitHub Actions.
 
 Example content for the CI/CD page:
