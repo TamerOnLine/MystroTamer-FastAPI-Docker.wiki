@@ -10,3 +10,4 @@ Hi! I'm **Tamer Hamad Faour**, the maintainer of this project. I specialize in F
 - 📊 **Kaggle:** [TamerOnLine](https://www.kaggle.com/tameronline)
 
 Feel free to reach out for collaboration or queries at [info@tameronline.com](mailto:info@tameronline.com).
+
